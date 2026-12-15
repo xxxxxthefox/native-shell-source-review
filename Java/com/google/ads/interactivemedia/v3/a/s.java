@@ -1,0 +1,9 @@
+package com.google.ads.interactivemedia.v3.a;
+
+import java.lang.reflect.Type;
+
+/* JADX INFO: compiled from: IMASDK */
+/* JADX INFO: loaded from: classes.dex */
+public interface s<T> {
+    l a(T t, Type type, r rVar);
+}

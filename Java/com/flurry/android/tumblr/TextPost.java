@@ -1,0 +1,44 @@
+package com.flurry.android.tumblr;
+
+import android.os.Bundle;
+import android.text.TextUtils;
+
+/* JADX INFO: loaded from: classes.dex */
+public class TextPost extends Post {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private String f209a;
+    private String b;
+
+    public TextPost(String str) {
+        if (TextUtils.isEmpty(str)) {
+            throw new IllegalArgumentException("Body to post cannot be null or empty");
+        }
+        this.b = str;
+    }
+
+    public void setTitle(String str) {
+        this.f209a = str;
+    }
+
+    String a() {
+        return this.f209a;
+    }
+
+    String b() {
+        return this.b;
+    }
+
+    @Override // com.flurry.android.tumblr.Post
+    Bundle c() {
+        Bundle bundle = new Bundle();
+        bundle.putString("com.flurry.android.post_title", a());
+        bundle.putString("com.flurry.android.post_body", b());
+        bundle.putString("com.flurry.android.post_ios_deeplinks", e());
+        bundle.putString("com.flurry.android.post_android_deeplinks", d());
+        bundle.putString("com.flurry.android.post_weblink", f());
+        bundle.putBoolean("com.flurry.android.is_text_post", true);
+        bundle.putInt("com.flurry.android.post_id", g());
+        return bundle;
+    }
+}

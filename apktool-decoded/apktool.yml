@@ -1,0 +1,72 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: NativeShell-pub-debug.apk
+compressionType: false
+doNotCompress:
+- resources.arsc
+- assets/fingerprint.txt
+- assets/main.1.com.native.client.obb
+- png
+- jpg
+isFrameworkApk: false
+packageInfo:
+  forcedPackageId: '127'
+  renameManifestPackage: null
+sdkInfo:
+  minSdkVersion: '15'
+  targetSdkVersion: '21'
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  allclasses-frame.html: '8'
+  allclasses-noframe.html: '8'
+  constant-values.html: '8'
+  deprecated-list.html: '8'
+  help-doc.html: '8'
+  index-all.html: '8'
+  index.html: '8'
+  overview-tree.html: '8'
+  package-list: '8'
+  stylesheet.css: '8'
+  jsr305_annotations/Jsr305_annotations.gwt.xml: '8'
+  com/mobileapptracker/Encryption.html: '8'
+  com/mobileapptracker/FacebookReceiver.html: '8'
+  com/mobileapptracker/MATConstants.html: '8'
+  com/mobileapptracker/MATEventItem.html: '8'
+  com/mobileapptracker/MATEventQueue.Add.html: '8'
+  com/mobileapptracker/MATEventQueue.Dump.html: '8'
+  com/mobileapptracker/MATEventQueue.html: '8'
+  com/mobileapptracker/MATProvider.html: '8'
+  com/mobileapptracker/MATResponse.html: '8'
+  com/mobileapptracker/MATTestRequest.html: '8'
+  com/mobileapptracker/MobileAppTracker.html: '8'
+  com/mobileapptracker/Parameters.html: '8'
+  com/mobileapptracker/TimeIgnoringComparator.html: '8'
+  com/mobileapptracker/Tracker.ObservableChanged.html: '8'
+  com/mobileapptracker/Tracker.html: '8'
+  com/mobileapptracker/UrlRequester.html: '8'
+  com/mobileapptracker/package-frame.html: '8'
+  com/mobileapptracker/package-summary.html: '8'
+  com/mobileapptracker/package-tree.html: '8'
+  com/mobileapptracker/package-use.html: '8'
+  com/mobileapptracker/class-use/MobileAppTracker.html: '8'
+  com/android/vending/billing/IInAppBillingService.aidl: '8'
+  com/native/client/.manus-790722573161ef8085fbc797e4e32b99.tmp: '8'
+  index-files/index-1.html: '8'
+  index-files/index-2.html: '8'
+  index-files/index-3.html: '8'
+  index-files/index-4.html: '8'
+  index-files/index-5.html: '8'
+  index-files/index-6.html: '8'
+  resources/background.gif: '8'
+  resources/inherit.gif: '8'
+  resources/tab.gif: '8'
+  resources/titlebar.gif: '8'
+  resources/titlebar_end.gif: '8'
+usesFramework:
+  ids:
+  - 1
+  tag: null
+version: 2.7.0-dirty
+versionInfo:
+  versionCode: '100'
+  versionName: 2.99.99

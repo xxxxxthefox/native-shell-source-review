@@ -1,0 +1,9 @@
+package com.google.ads.interactivemedia.v3.a;
+
+import java.lang.reflect.Type;
+
+/* JADX INFO: compiled from: IMASDK */
+/* JADX INFO: loaded from: classes.dex */
+public interface k<T> {
+    T b(l lVar, Type type, j jVar) throws p;
+}

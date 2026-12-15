@@ -1,0 +1,42 @@
+<native version="4">
+<External>null</External>
+<External>nil</External>
+<Item class="Workspace" referent="RBX0">
+  <Properties>
+    <bool name="FilteringEnabled">true</bool>
+    <string name="Name">Workspace</string>
+  </Properties>
+  <Item class="Part" referent="RBX1">
+  <Properties>
+    <bool name="Anchored">true</bool>
+    <bool name="CanCollide">true</bool>
+    <CoordinateFrame name="CFrame">0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1</CoordinateFrame>
+    <int name="BrickColor">194</int>
+    <string name="Name">Large Ground Baseplate</string>
+    <Vector3 name="Size">1024, 2, 4096</Vector3>
+    <token name="TopSurface">0</token>
+    <token name="BottomSurface">0</token>
+  </Properties>
+  </Item>
+  <Item class="SpawnLocation" referent="RBX3">
+    <Properties>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">false</bool>
+      <CoordinateFrame name="CFrame">0, 2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1</CoordinateFrame>
+      <int name="Duration">0</int>
+      <int name="BrickColor">28</int>
+      <string name="Name">Hidden Offline Spawn</string>
+      <Vector3 name="Size">2, 1, 2</Vector3>
+      <token name="TopSurface">0</token>
+      <token name="BottomSurface">0</token>
+      <bool name="Neutral">true</bool>
+      <float name="Transparency">1</float>
+    </Properties>
+  </Item>
+</Item>
+<Item class="StarterGui" referent="RBX4">
+  <Properties>
+    <string name="Name">StarterGui</string>
+  </Properties>
+</Item>
+</native>

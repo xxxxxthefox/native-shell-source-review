@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="EnvironmentArray">
+        <item>www.native.com/</item>
+        <item>www.gametest1.nativelabs.com/</item>
+        <item>www.gametest2.nativelabs.com/</item>
+        <item>www.gametest3.nativelabs.com/</item>
+        <item>www.gametest4.nativelabs.com/</item>
+        <item>www.gametest5.nativelabs.com/</item>
+        <item>www.sitetest1.nativelabs.com/</item>
+        <item>www.sitetest2.nativelabs.com/</item>
+        <item>www.sitetest3.nativelabs.com/</item>
+        <item>www.sitetest4.nativelabs.com/</item>
+        <item>allen.sitetest3.nativelabs.com/</item>
+        <item>anthony.sitetest3.nativelabs.com/</item>
+        <item>alex.sitetest3.nativelabs.com/</item>
+        <item>baker.sitetest3.nativelabs.com/</item>
+        <item>ernie.sitetest3.nativelabs.com/</item>
+        <item>guru.sitetest3.nativelabs.com/</item>
+        <item>rosemary.sitetest3.nativelabs.com/</item>
+        <item>antoni.sitetest3.nativelabs.com/</item>
+        <item>isaiah.sitetest3.nativelabs.com/</item>
+        <item>akshay.sitetest3.nativelabs.com/</item>
+        <item>ying.sitetest3.nativelabs.com/</item>
+        <item>wooldridge.sitetest3.nativelabs.com/</item>
+        <item>je.sitetest3.nativelabs.com/</item>
+        <item>jeremy.sitetest3.nativelabs.com/</item>
+        <item>manika.sitetest3.nativelabs.com/</item>
+        <item>linjun.sitetest3.nativelabs.com/</item>
+        <item>shailendra.sitetest3.nativelabs.com/</item>
+    </string-array>
+    <string-array name="EnvironmentArrayMobile">
+        <item>m.native.com/</item>
+        <item>m.gametest1.nativelabs.com/</item>
+        <item>m.gametest2.nativelabs.com/</item>
+        <item>m.gametest3.nativelabs.com/</item>
+        <item>m.gametest4.nativelabs.com/</item>
+        <item>m.gametest5.nativelabs.com/</item>
+        <item>m.sitetest1.nativelabs.com/</item>
+        <item>m.sitetest2.nativelabs.com/</item>
+        <item>m.sitetest3.nativelabs.com/</item>
+        <item>m.sitetest4.nativelabs.com/</item>
+        <item>allen.sitetest3.nativelabs.com/</item>
+        <item>anthony.sitetest3.nativelabs.com/</item>
+        <item>alex.sitetest3.nativelabs.com/</item>
+        <item>baker.sitetest3.nativelabs.com/</item>
+        <item>ernie.sitetest3.nativelabs.com/</item>
+        <item>guru.sitetest3.nativelabs.com/</item>
+        <item>rosemary.sitetest3.nativelabs.com/</item>
+        <item>antoni.sitetest3.nativelabs.com/</item>
+        <item>isaiah.sitetest3.nativelabs.com/</item>
+        <item>akshay.sitetest3.nativelabs.com/</item>
+        <item>ying.sitetest3.nativelabs.com/</item>
+        <item>wooldridge.sitetest3.nativelabs.com/</item>
+        <item>je.sitetest3.nativelabs.com/</item>
+        <item>jeremy.sitetest3.nativelabs.com/</item>
+        <item>manika.sitetest3.nativelabs.com/</item>
+        <item>linjun.sitetest3.nativelabs.com/</item>
+        <item>shailendra.sitetest3.nativelabs.com/</item>
+    </string-array>
+    <string-array name="GenderArray">
+        <item>Choose one</item>
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+    <string-array name="MonthArray">
+        <item>Jan.</item>
+        <item>Feb.</item>
+        <item>Mar.</item>
+        <item>Apr.</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>Aug.</item>
+        <item>Sept.</item>
+        <item>Oct.</item>
+        <item>Nov.</item>
+        <item>Dec.</item>
+    </string-array>
+</resources>

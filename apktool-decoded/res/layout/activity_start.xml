@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.native.client.components.RbxLinearLayout android:orientation="vertical" android:id="@id/activity_start" android:background="@drawable/home_bkg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="2.0">
+        <ImageView android:layout_gravity="center" android:id="@id/activity_start_logo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/native_logo" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="6.0">
+        <RelativeLayout android:gravity="center" android:id="@id/activity_start_facebook_container" android:layout_width="250.0dip" android:layout_height="@dimen/landingButtonHeight" android:layout_marginBottom="20.0dip">
+            <com.native.client.components.RbxButton android:textSize="@dimen/startFacebookLogInTextSize" android:gravity="center|right" android:id="@id/gigya_facebook_login" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/FacebookLandingLong" android:layout_centerInParent="true" style="@style/Theme.Native.Button.Flat.Blue.Settings" />
+            <ImageView android:id="@id/gigya_facebook_icon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="@dimen/settingsIconHeight" android:layout_marginLeft="@dimen/facebookIconMargin" android:src="@drawable/icon_facebook_white" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <com.native.client.components.RbxButton android:enabled="true" android:id="@id/login_button" android:layout_width="250.0dip" android:layout_height="@dimen/landingButtonHeight" android:text="@string/LoginButton" style="@style/Theme.Native.Button.Flat.White.Settings" />
+        <Space android:layout_width="20.0dip" android:layout_height="20.0dip" />
+        <com.native.client.components.RbxButton android:enabled="true" android:id="@id/signup_button" android:layout_width="250.0dip" android:layout_height="@dimen/landingButtonHeight" android:text="@string/SignupLower" style="@style/Theme.Native.Button.Flat.White.Settings" />
+        <Space android:layout_width="20.0dip" android:layout_height="20.0dip" />
+        <com.native.client.components.RbxButton android:enabled="true" android:id="@id/play_now_button" android:layout_width="250.0dip" android:layout_height="@dimen/landingButtonHeight" android:text="@string/PlayNowButtonLabel" style="@style/Theme.Native.Button.Flat.White.Settings" />
+        <Space android:layout_width="20.0dip" android:layout_height="12.0dip" />
+        <com.native.client.components.RbxButton android:enabled="true" android:id="@id/offline_sample_button" android:layout_width="250.0dip" android:layout_height="@dimen/landingButtonHeight" android:text="@string/offline_sample_button" style="@style/Theme.Native.Button.Flat.White.Settings" />
+        <Space android:layout_width="20.0dip" android:layout_height="8.0dip" />
+        <com.native.client.components.RbxButton android:enabled="true" android:id="@id/diagnostics_button" android:layout_width="250.0dip" android:layout_height="@dimen/landingButtonHeight" android:text="@string/diagnostics_button" style="@style/Theme.Native.Button.Flat.White.Settings" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="2.0">
+        <TextView android:textSize="15.0sp" android:textColor="@color/shell_text_normal" android:ellipsize="none" android:gravity="bottom|center" android:id="@id/tvStartFinePrint" android:padding="20.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lorem_ipsum" android:maxLines="100" android:scrollHorizontally="false" android:singleLine="false" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <ImageButton android:layout_gravity="end" android:id="@id/about_button" android:background="@android:color/transparent" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip" android:src="@drawable/about_icon_2" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:onClick="onAbout" android:contentDescription="@string/empty" />
+    </RelativeLayout>
+</com.native.client.components.RbxLinearLayout>

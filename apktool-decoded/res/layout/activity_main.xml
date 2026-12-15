@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/activity_main" android:background="@android:color/white" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <android.support.v7.widget.Toolbar android:id="@id/toolbar" android:background="@color/RbxBlue3" android:layout_width="fill_parent" android:layout_height="54.0dip" android:minHeight="54.0dip" app:titleTextAppearance="@style/NativeCompatTheme.Toolbar.TitleText" app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+        <com.native.client.ReclickableTabHost android:id="@android:id/tabhost" android:layout_width="fill_parent" android:layout_height="fill_parent"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true">
+                    <View android:layout_gravity="bottom" android:background="#fff9f9f9" android:layout_width="500.0dip" android:layout_height="60.0dip" android:layout_weight="1.0" />
+                    <RelativeLayout android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TabWidget android:gravity="bottom|center" android:layout_gravity="bottom" android:id="@android:id/tabs" android:background="#fff9f9f9" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_alignParentBottom="true" android:tabStripEnabled="false" android:showDividers="none" />
+                        <FrameLayout android:layout_gravity="bottom" android:id="@android:id/tabcontent" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_alignParentBottom="true" />
+                    </RelativeLayout>
+                    <View android:layout_gravity="bottom" android:background="#fff9f9f9" android:layout_width="500.0dip" android:layout_height="60.0dip" android:layout_weight="1.0" />
+                </LinearLayout>
+                <FrameLayout android:id="@id/realtabcontent" android:background="#ff9a9a9a" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="60.0dip" />
+            </RelativeLayout>
+        </com.native.client.ReclickableTabHost>
+    </LinearLayout>
+</FrameLayout>

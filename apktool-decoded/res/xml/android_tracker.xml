@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="ga_sessionTimeout">300</integer>
+    <bool name="ga_autoActivityTracking">true</bool>
+    <screenName name="com.native.client.ActivityNativeMain">NativeMobileAndroid ActivityNativeMain</screenName>
+    <screenName name="com.native.client.ActivityNativeSidebar">NativeMobileAndroid ActivityNativeSidebar</screenName>
+    <screenName name="com.native.client.NativeWebFragment">NativeMobileAndroid ActivityWebView</screenName>
+    <screenName name="com.native.client.ActivityFragmentTest">NativeMobileAndroid ActivityFragmentTest</screenName>
+    <screenName name="com.native.client.ActivityGlView">NativeMobileAndroid ActivityGlView</screenName>
+    <screenName name="com.native.client.ActivityCurlTest">NativeMobileAndroid ActivityCurlTest</screenName>
+    <string name="ga_trackingId">UA-51088233-1</string>
+    <bool name="ga_reportUncaughtExceptions">true</bool>
+</resources>
